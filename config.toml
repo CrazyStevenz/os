@@ -42,10 +42,6 @@ downloadsWorkaround = true
 [icedos.applications.steam.headless-session]
 steamOS = true
 
-[icedos.applications.sunshine-headless.gamescope]
-hdr = true
-colorManagement = true
-
 [icedos.applications.sunshine-headless.session.controllers]
 excludeHost = false
 
@@ -296,7 +292,7 @@ packages = [
   "faugus-launcher", # Run Windows games using UMU-Launcher
   # "ghex", # HEX editor
   # "nextcloud-client", # Used for two-way syncing with Nextcloud
-  "owmods-gui", # Outer Wilds Mod Manager
+  # "owmods-gui", # Outer Wilds Mod Manager
   # "stremio-linux-shell",
   "qbittorrent",
 ]

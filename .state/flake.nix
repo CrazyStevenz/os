@@ -9,7 +9,7 @@
       url = "github:nix-community/home-manager";
     };
     icedos-config = {
-      url = "path:/nix/store/i47bxrcc006h0b7y68a9bx1y6ab4lnxr-icedos-config";
+      url = "path:/nix/store/6nhi58yqh0si3c5gxmvaxlnk6d4rik4f-icedos-config";
     };
     icedos-config-hytale-launcher = {
       inputs = {
@@ -23,7 +23,7 @@
       follows = "icedos-config/icedos";
     };
     icedos-github_icedos_apps = {
-      url = "github:icedos/apps/6e3acf19faf9a8d62e3641715815eb7236dcba75";
+      url = "github:icedos/apps/6703b3cb1af3ab0cbcabc24dc7d7542a6f35e48d";
     };
     icedos-github_icedos_apps-celluloid = {
       inputs = { };
@@ -41,7 +41,7 @@
       url = "path:/nix/store/crb5iyljvk4kh2mf3bnb9a21v4l8jvbg-icedos-github_icedos_desktop-stylix-subflake";
     };
     icedos-github_icedos_gaming = {
-      url = "github:icedos/gaming/850abae0e9ce96c2498c2bf71e20a968498c2e82";
+      url = "github:icedos/gaming/7c36e35d6f3fd93b1a4a23b90c22bc05b093e45e";
     };
     icedos-github_icedos_gaming-aagl = {
       inputs = {
@@ -60,10 +60,10 @@
       url = "path:/nix/store/b42rsxan9wnxbvk89hxc97c1rczny6hc-icedos-github_icedos_gaming-proton-launch-subflake";
     };
     icedos-github_icedos_hardware = {
-      url = "github:icedos/hardware/f9b4f897f14ce2c8828b8220fab680a5eab3a4b5";
+      url = "github:icedos/hardware/6edc5d4cbbcb391074be0ea9b8fa3021b0b16906";
     };
     icedos-github_icedos_kde = {
-      url = "github:icedos/kde/27837d1f0dd7c8a55cc9137e45cbd157e96ba7c0";
+      url = "github:icedos/kde/4c6276543bd1687eeb0bccbbcbdb5c7cdbf0bfba";
     };
     icedos-github_icedos_kde-default = {
       inputs = {
@@ -96,7 +96,7 @@
       url = "path:/nix/store/c4kbdm8j9zl9vl23mgclszb7cki87n36-icedos-github_icedos_providers-nur-subflake";
     };
     icedos-github_icedos_tweaks = {
-      url = "github:icedos/tweaks/f986891bcf3fa9863e368a7a99f03117f093a158";
+      url = "github:icedos/tweaks/452889470c2b1ae712244b32ab76efbeafba3b36";
     };
     icedos-github_icedos_virtualisation = {
       url = "github:icedos/virtualisation/eac61965dc47fccc50f7f6c67f4a379b5ea6a4d8";
