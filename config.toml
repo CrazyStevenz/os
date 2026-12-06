@@ -1,6 +1,6 @@
 [[icedos.repositories]]
 url = "github:icedos/apps"
-# overrideUrl = "path:/home/stef/code/os/.repos/apps"
+overrideUrl = "path:/home/stef/code/os/.repos/apps"
 modules = [
   "btop",
   "celluloid",
@@ -162,7 +162,15 @@ command = "nautilus"
 keys = ["Meta+E", "Meta+Ε"]
 
 [icedos.desktop.stylix]
-disabledTargets = ["blender", "chromium", "console", "kmscon", "vencord", "zed"]
+disabledTargets = [
+  "blender",
+  "chromium",
+  "console",
+  "kmscon",
+  "vencord",
+  "wayprompt",
+  "zed",
+]
 
 [icedos.desktop.users.stef]
 startupScript = "protonvpn-app"
@@ -352,4 +360,7 @@ packages = ["kdePackages"]
 [icedos.system.zsh.aliases]
 i = "icedos"
 ir = "icedos rebuild"
-iu = "icedos rebuild --update --lock-only && icedos rebuild" # I don't want the flake to reset on fail
+iu = "icedos rebuild --update"
+
+[icedos.system.toolset.rebuild]
+rollbackLocks = false # Keep the updated locks if a build fails

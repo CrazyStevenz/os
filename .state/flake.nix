@@ -9,7 +9,7 @@
       url = "github:nix-community/home-manager";
     };
     icedos-config = {
-      url = "path:/nix/store/6nhi58yqh0si3c5gxmvaxlnk6d4rik4f-icedos-config";
+      url = "path:/nix/store/hs1zxigryj6pm1p8yqf69rhpc2wvn83a-icedos-config";
     };
     icedos-config-hytale-launcher = {
       inputs = {
@@ -23,7 +23,7 @@
       follows = "icedos-config/icedos";
     };
     icedos-github_icedos_apps = {
-      url = "github:icedos/apps/6703b3cb1af3ab0cbcabc24dc7d7542a6f35e48d";
+      url = "path:/home/stef/code/os/.repos/apps";
     };
     icedos-github_icedos_apps-celluloid = {
       inputs = { };
@@ -41,7 +41,7 @@
       url = "path:/nix/store/crb5iyljvk4kh2mf3bnb9a21v4l8jvbg-icedos-github_icedos_desktop-stylix-subflake";
     };
     icedos-github_icedos_gaming = {
-      url = "github:icedos/gaming/7c36e35d6f3fd93b1a4a23b90c22bc05b093e45e";
+      url = "github:icedos/gaming/a6662128d9cf41d00faad4d589c7c6c908b25ff4";
     };
     icedos-github_icedos_gaming-aagl = {
       inputs = {
@@ -60,10 +60,10 @@
       url = "path:/nix/store/b42rsxan9wnxbvk89hxc97c1rczny6hc-icedos-github_icedos_gaming-proton-launch-subflake";
     };
     icedos-github_icedos_hardware = {
-      url = "github:icedos/hardware/6edc5d4cbbcb391074be0ea9b8fa3021b0b16906";
+      url = "github:icedos/hardware/ce6b70bb2e0b82a26dc6fc0010ede79d17c5f74a";
     };
     icedos-github_icedos_kde = {
-      url = "github:icedos/kde/4c6276543bd1687eeb0bccbbcbdb5c7cdbf0bfba";
+      url = "github:icedos/kde/506916469cbacda4a63e89edc08b42a3eed74124";
     };
     icedos-github_icedos_kde-default = {
       inputs = {
@@ -96,7 +96,7 @@
       url = "path:/nix/store/c4kbdm8j9zl9vl23mgclszb7cki87n36-icedos-github_icedos_providers-nur-subflake";
     };
     icedos-github_icedos_tweaks = {
-      url = "github:icedos/tweaks/452889470c2b1ae712244b32ab76efbeafba3b36";
+      url = "github:icedos/tweaks/48a8a2e6b08d490b9d110b92f15521a431f658a6";
     };
     icedos-github_icedos_virtualisation = {
       url = "github:icedos/virtualisation/eac61965dc47fccc50f7f6c67f4a379b5ea6a4d8";
