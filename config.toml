@@ -1,6 +1,6 @@
 [[icedos.repositories]]
 url = "github:icedos/apps"
-overrideUrl = "path:/home/stef/code/os/.repos/apps"
+# overrideUrl = "path:/home/stef/code/os/.repos/apps"
 modules = [
   "btop",
   "celluloid",
@@ -162,15 +162,7 @@ command = "nautilus"
 keys = ["Meta+E", "Meta+Ε"]
 
 [icedos.desktop.stylix]
-disabledTargets = [
-  "blender",
-  "chromium",
-  "console",
-  "kmscon",
-  "vencord",
-  "wayprompt",
-  "zed",
-]
+disabledTargets = ["blender", "chromium", "console", "kmscon", "vencord", "zed"]
 
 [icedos.desktop.users.stef]
 startupScript = "protonvpn-app"
@@ -294,14 +286,13 @@ packages = [
   # "parabolic", # Download web video and audio
   # "spek", # Audio file spectrogram analysis
 
-  # "android-tools", # Required for certain operations on Android phones
   # "audacity", # Sound editor
   # "curtail", # Image compressor
   "faugus-launcher", # Run Windows games using UMU-Launcher
   # "ghex", # HEX editor
   # "nextcloud-client", # Used for two-way syncing with Nextcloud
   # "owmods-gui", # Outer Wilds Mod Manager
-  # "stremio-linux-shell",
+  "stremio-linux-shell",
   "qbittorrent",
 ]
 
@@ -328,7 +319,7 @@ packages = [
   "handbrake", # Tool for converting video files and ripping DVDs
   "jq", # Lightweight and flexible command-line JSON processor
   # "mission-center", # CPU, Memory, Disk, Network and GPU usage monitor
-  "nodejs_22",
+  "nodejs_26",
   "pnpm", # Fast, disk space efficient package manager for JavaScript
   "proton-vpn",
   "signal-desktop",
