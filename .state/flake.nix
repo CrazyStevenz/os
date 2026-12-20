@@ -9,7 +9,7 @@
       url = "github:nix-community/home-manager";
     };
     icedos-config = {
-      url = "path:/nix/store/3z6s0aj6wykm3cdz0a96dbgd7ind9cgk-icedos-config";
+      url = "path:/nix/store/9hqy363h30y0rq9949z6d1f6v99pic0b-icedos-config";
     };
     icedos-config-hytale-launcher = {
       inputs = {
@@ -23,7 +23,7 @@
       follows = "icedos-config/icedos";
     };
     icedos-github_icedos_apps = {
-      url = "github:icedos/apps/7c0fc5d99da72edac5cfdd970577b6eda7a1c988";
+      url = "github:icedos/apps/371b8d68a79118d8046e26ba7ed2ab6cfe63962b";
     };
     icedos-github_icedos_apps-celluloid = {
       inputs = { };
@@ -41,7 +41,7 @@
       url = "path:/nix/store/crb5iyljvk4kh2mf3bnb9a21v4l8jvbg-icedos-github_icedos_desktop-stylix-subflake";
     };
     icedos-github_icedos_gaming = {
-      url = "github:icedos/gaming/f72e742b83a31e5f035739e290a9b146ae910e85";
+      url = "github:icedos/gaming/7df1d33be839b7b402c682722ad89d162dce0c3d";
     };
     icedos-github_icedos_gaming-aagl = {
       inputs = {
@@ -60,10 +60,10 @@
       url = "path:/nix/store/b42rsxan9wnxbvk89hxc97c1rczny6hc-icedos-github_icedos_gaming-proton-launch-subflake";
     };
     icedos-github_icedos_hardware = {
-      url = "github:icedos/hardware/3f08237a653146401e0a812c41806f8e27b63590";
+      url = "github:icedos/hardware/af21c82ce0f29e9d4ec16a84af2b7457dc6177f8";
     };
     icedos-github_icedos_kde = {
-      url = "github:icedos/kde/d8e9b19f193095adfeca08a9786f3f95893c36be";
+      url = "github:icedos/kde/62a02182c71f994ad03a3876733e7ef3f84a5305";
     };
     icedos-github_icedos_kde-default = {
       inputs = {
