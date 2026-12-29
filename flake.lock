@@ -3,11 +3,11 @@
     "cache-server": {
       "flake": false,
       "locked": {
-        "lastModified": 1797740913,
-        "narHash": "sha256-KGWa/eD/P1caGZkeUfZjhQY0xzoHVQkj/3TxZwbOAN0=",
+        "lastModified": 1798117495,
+        "narHash": "sha256-Gxl8t92kAwZrOTIBxLF+V6DnuQ2DtAZlMHZ5rV4OpSQ=",
         "owner": "icedos",
         "repo": "cache-server",
-        "rev": "c2a06080090b10eaf08e39f047ac8c95cd5d486a",
+        "rev": "407f973cc6c7d60dbd579ca4749848d6a4fec756",
         "type": "github"
       },
       "original": {
